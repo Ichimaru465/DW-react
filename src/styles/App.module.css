@@ -1,0 +1,55 @@
+.container {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #0d1117;
+  padding: 40px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.mainGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.val {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Estilos del Gráfico Visual */
+.chartContainer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 150px;
+  padding-top: 20px;
+}
+
+.bar {
+  width: 12%;
+  background: linear-gradient(to top, #0055ff, #00d4ff);
+  border-radius: 6px 6px 0 0;
+  position: relative;
+  transition: opacity 0.3s;
+}
+
+.bar:hover {
+  opacity: 0.8;
+}
+
+.tooltip {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  color: #8b949e;
+}

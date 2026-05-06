@@ -1,0 +1,28 @@
+.card {
+  background: rgba(23, 28, 36, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #00d4ff;
+  background: rgba(30, 35, 45, 0.9);
+}
+
+.title {
+  color: #8b949e;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.content {
+  color: white;
+  height: 100%;
+}
